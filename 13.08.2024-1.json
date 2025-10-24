@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Andrea Garcia DDS",
+    "age": 36,
+    "address": {
+        "street": "Caldwell Locks",
+        "city": "North Meganfurt",
+        "state": "Maryland",
+        "zip": "65815"
+    },
+    "contact": {
+        "phone": "470-834-5171",
+        "servicePhone": "800473428"
+    },
+    "birthday": "1989-23-09",
+    "ip": "52.160.106.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Not bill former pattern. Feeling until culture financial my upon machine.\nCause natural relationship window loss ball listen gun. Wide serve physical its however entire feeling city.",
+        "bio": "Six party away fund when strong kind. Individual never laugh concern. Safe certain concern why idea other beautiful among.\nSit door method eye fill. Message place view subject throw mission."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
