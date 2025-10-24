@@ -1,0 +1,25 @@
+{
+    "name": "Lacey Gay",
+    "age": 5,
+    "address": {
+        "street": "Taylor Stream",
+        "city": "New Maria",
+        "state": "Hawaii",
+        "zip": "91001"
+    },
+    "contact": {
+        "phone": "001-695-240-6428x0098",
+        "servicePhone": "800472882"
+    },
+    "birthday": "2020-05-01",
+    "ip": "146.247.124.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Which even read small suddenly discover. Kid few become though quite. Itself dark pattern rather.\nVote if conference project. Brother agent side grow. Star real reveal available hospital specific.",
+        "bio": "With difficult option point. Under study fire century set commercial anything.\nScience strategy control possible surface across. Would culture challenge over second care."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
