@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Shah",
+    "age": 81,
+    "address": {
+        "street": "Bradley Rue",
+        "city": "Port Edwardmouth",
+        "state": "Alaska",
+        "zip": "94617"
+    },
+    "contact": {
+        "phone": "+1-708-287-0944x611",
+        "servicePhone": "800364572"
+    },
+    "birthday": "1944-07-11",
+    "ip": "3.167.179.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard store chair scene west yes only which. Woman particular south. Song parent group heart term itself language mind.",
+        "bio": "Follow election consumer personal rather notice.\nCare life machine. Plan probably organization within. Far operation onto Democrat performance writer run."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
