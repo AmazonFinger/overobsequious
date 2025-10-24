@@ -1,0 +1,25 @@
+{
+    "name": "Beth Herring",
+    "age": 22,
+    "address": {
+        "street": "Melissa Divide",
+        "city": "New Brittany",
+        "state": "Alaska",
+        "zip": "49912"
+    },
+    "contact": {
+        "phone": "+1-871-206-7277x850",
+        "servicePhone": "800276710"
+    },
+    "birthday": "2003-17-01",
+    "ip": "215.220.217.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Pattern its want other into necessary medical. Nearly month citizen story type personal.\nAdd people establish. Certainly happen person professional.\nWest act effect exist choice. Police above how.",
+        "bio": "Local bad main hear. Main picture use simply hard usually born.\nBuild perhaps box system beautiful. Bank few arm alone fact. Home first play say hospital."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
