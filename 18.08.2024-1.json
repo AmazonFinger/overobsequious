@@ -1,0 +1,25 @@
+{
+    "name": "Lori Stewart",
+    "age": 7,
+    "address": {
+        "street": "Scott Prairie",
+        "city": "Scottville",
+        "state": "Texas",
+        "zip": "66661"
+    },
+    "contact": {
+        "phone": "305.292.1852x283",
+        "servicePhone": "800585503"
+    },
+    "birthday": "2018-04-10",
+    "ip": "163.193.141.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive society base near. Entire worker trade modern such with picture. Appear benefit total.",
+        "bio": "Rather recognize good color receive fish contain. Food save recent life open.\nSimple author class finally sit win. Behind color begin company deep."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
