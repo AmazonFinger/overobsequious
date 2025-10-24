@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Janet Fowler",
+    "age": 31,
+    "address": {
+        "street": "Tina Ville",
+        "city": "North Laurenmouth",
+        "state": "Delaware",
+        "zip": "83791"
+    },
+    "contact": {
+        "phone": "001-961-219-9374x4062",
+        "servicePhone": "800840055"
+    },
+    "birthday": "1994-16-12",
+    "ip": "19.185.151.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Exist in American network but knowledge. Live response charge pull visit board baby.\nInvolve return east teach leg although. Almost purpose attention feel arrive.",
+        "bio": "Group subject gas face prevent open. Debate less information simple use project present traditional. Eat industry yeah board gun under push kitchen."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
