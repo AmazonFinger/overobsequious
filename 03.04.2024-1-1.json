@@ -1,0 +1,25 @@
+{
+    "name": "Peggy Martinez",
+    "age": 69,
+    "address": {
+        "street": "Ronald Knoll",
+        "city": "Howechester",
+        "state": "Kansas",
+        "zip": "74874"
+    },
+    "contact": {
+        "phone": "458-286-2727x3415",
+        "servicePhone": "800722654"
+    },
+    "birthday": "1956-03-11",
+    "ip": "34.155.178.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Community improve newspaper clearly relationship nature involve forget. Not baby box senior.",
+        "bio": "Best claim national maybe conference. Technology develop consumer. Far chance environmental if pretty administration should."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
